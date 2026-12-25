@@ -430,14 +430,14 @@
 		"vscode:prepublish": "pnpm check"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.5.15",
-		"@types/node": "26.6.5",
+		"@biomejs/biome": "2.6.12",
+		"@types/node": "26.6.12",
 		"@vscode/l10n-dev": "0.0.35",
-		"@vscode/vsce": "4.0.0",
-		"fast-xml-parser": "5.11.2",
-		"tsx": "4.23.15",
-		"typescript": "7.0.2",
-		"vitest": "5.0.5"
+		"@vscode/vsce": "4.1.1",
+		"fast-xml-parser": "5.12.1",
+		"tsx": "4.23.16",
+		"typescript": "7.1.2",
+		"vitest": "5.1.2"
 	},
 	"packageManager": "pnpm@11.13.1"
 }
